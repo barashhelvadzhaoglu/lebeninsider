@@ -509,3 +509,12 @@ Marienplatz'taki büyük pazar açılmadan da Münih'te Noel havası başladı. 
 **Ekran:** 27 Kasım · mağazalar 24:00'e kadar / Marienplatz pazarı 22:00'ye kadar / Sonraki: 12 Aralık Cumartesi
 **Kaynak:** https://www.muenchen.de/shopping/aktuell/shopping-naechte-und-abendoeffnungen-muenchen
 **Kayıt:** Dosya adı `L1 · Lange Shopping-Nacht.mp3` → Downloads
+
+---
+
+## E1 · Türk ehliyeti dilekçesi (Bundestag No. 207725)
+**Başlık:** Türk ehliyeti Almanya'da sınavsız çevrilsin mi? Bundestag'a dilekçe 🚗 #shorts
+**Seslendirme:** Türkiye'de yıllardır araba kullansan bile, Almanya'da Türk ehliyetini çevirmek için hem teorik hem pratik sınava girmen gerekiyor; sürücü kursuyla birlikte maliyet birkaç bin Euro'yu bulabiliyor. Şimdi Federal Meclis'e, yani Bundestag'a bir dilekçe sunuldu: Türkiye'de alınan A ve B sınıfı ehliyetlerin Almanya'da sınavsız çevrilebilmesi isteniyor. Şu an altı bin üç yüzden fazla imza var. Otuz bin imzaya ulaşan dilekçeler genelde Meclis'in dilekçe komisyonunda açık oturumda görüşülüyor; bu, kuralın hemen değişeceği anlamına gelmiyor. İmzalar 30 Aralık'a kadar toplanıyor. Dilekçeye göz atmak istersen link açıklamada. Almanya'da yaşamın küçük detayları için takip et.
+**Ekran:** Türk ehliyeti → Almanya: sınav şart / Bundestag dilekçesi No. 207725 / 6.300+ imza · hedef 30.000 / Son tarih: 30 Aralık
+**Kaynak:** https://epetitionen.bundestag.de/content/petitionen/_2026/_08/_27/Petition_207725.html
+**Kayıt:** `E1 · Ehliyet dilekçesi.mp3` → Downloads
