@@ -518,3 +518,19 @@ Marienplatz'taki büyük pazar açılmadan da Münih'te Noel havası başladı. 
 **Ekran:** Türk ehliyeti → Almanya: sınav şart / Bundestag dilekçesi No. 207725 / 6.300+ imza · hedef 30.000 / Son tarih: 30 Aralık
 **Kaynak:** https://epetitionen.bundestag.de/content/petitionen/_2026/_08/_27/Petition_207725.html
 **Kayıt:** `E1 · Ehliyet dilekçesi.mp3` → Downloads
+
+---
+
+## T1 · Münih'e özel — Münih'ten direkt Roma, Milano ve Paris
+**Başlık:** Münih'ten trenle aktarmasız Roma'ya! 🇮🇹 2027'den itibaren #shorts
+**Seslendirme:** Münih'ten trenle aktarmasız İtalya'ya gitmek mümkün oluyor. 2027 yazından itibaren İtalyan hızlı treni Frecciarossa ilk kez Almanya'da sefer yapacak. Münih'ten Innsbruck üzerinden Milano'ya yaklaşık altı buçuk saatte, Roma'ya yaklaşık sekiz buçuk saatte, her gün direkt. Paris'e giden TGV'lere de hafta sonları ek seferler geliyor. İki uyarı: İtalya yönündeki hızlı trenlerde koltuk rezervasyonu zorunlu, ve Deutschlandticket bu trenlerde geçmiyor. Almanya'da yaşamın küçük detayları için takip et.
+**Ekran:** Münih → Milano ~6,5 saat / Münih → Roma ~8,5 saat / 2027 yazından itibaren, her gün direkt / Rezervasyon zorunlu · Deutschlandticket geçmez
+**Kaynak:** https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Ab-Sommer-2027-neue-Direktverbindungen-von-Muenchen-ueber-Innsbruck-nach-Mailand-und-Rom-starten-14044616
+**Kayıt:** `T1 · Münih Roma tren.mp3` → Downloads
+
+## T2 · Almanya geneli — Yeni Avrupa tren hatları ve tek uygulamadan bilet
+**Başlık:** Almanya'dan trenle Avrupa: 2027'de yeni direkt hatlar 🚆 #shorts
+**Seslendirme:** Almanya'dan trenle Avrupa'ya gitmek 2027'de kolaylaşıyor. Hamburg'dan Kopenhag'a gün boyunca iki saatte bir direkt tren. Frankfurt'tan Nürnberg üzerinden Viyana'ya günde on dört sefer, Leipzig'den Viyana'ya yeniden direkt ICE. Stuttgart–Paris arası günde on iki tren, Bremen'den Amsterdam'a direkt bağlantı, Köln'den Brüksel Havalimanı üzerinden Anvers'e ICE. En güzel haber de bilet tarafında: DB Navigator'dan artık Avusturya, İsviçre, İtalya, Fransa, Eurostar ve İngiltere trenlerinin biletleri de alınabiliyor. Sen trenle hangi ülkeye giderdin? Almanya'da yaşamın küçük detayları için takip et.
+**Ekran:** Hamburg → Kopenhag: 2 saatte bir / Frankfurt → Viyana: günde 14 / Stuttgart → Paris: günde 12 / Bremen → Amsterdam · Köln → Anvers / DB Navigator: 10.000+ Avrupa durağı
+**Kaynak:** https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322
+**Kayıt:** `T2 · Avrupa tren hatları.mp3` → Downloads
