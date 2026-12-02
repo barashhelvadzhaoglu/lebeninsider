@@ -534,3 +534,29 @@ Marienplatz'taki büyük pazar açılmadan da Münih'te Noel havası başladı. 
 **Ekran:** Hamburg → Kopenhag: 2 saatte bir / Frankfurt → Viyana: günde 14 / Stuttgart → Paris: günde 12 / Bremen → Amsterdam · Köln → Anvers / DB Navigator: 10.000+ Avrupa durağı
 **Kaynak:** https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322
 **Kayıt:** `T2 · Avrupa tren hatları.mp3` → Downloads
+
+---
+
+## K1 · en geç 9 Ara (yayın) · Krampus Yürüyüşü — 13 Aralık (35 sn)
+
+**Seslendirme:** Münih'in göbeğinde boynuzlu canavarlar yürüyecek! 13 Aralık Pazar, saat tam 15'te Krampuslauf başlıyor. Bavyera, Avusturya ve Güney Tirol'den 300'ü aşkın Krampus ve Perchten; maskeler, postlar ve dev çanlarla. Yürüyüş Frauenplatz'tan başlıyor, Viktualienmarkt'tan geçip Altes Rathaus'ta bitiyor. Ücretsiz ama 50 bine yakın kişi bekleniyor; ön sıra için erken git. Küçük çocuklar maskelerden ve çan sesinden korkabilir, onu da bil. Bu gelenek ne demek? Krampus, Aziz Nikolaus'un yaramaz çocukları korkutan arkadaşı. Almanya'da yaşamın renkli detayları için takip et.
+**Ekran:** 13 Aralık Pazar · 15:00–17:00 / Frauenplatz → Viktualienmarkt → Altes Rathaus / Ücretsiz · erken git / ⚠️ Küçük çocuklar ürkebilir
+**Görsel:** AI görsel (köşeye "Temsili görsel / AI" yazısı) — karlı eski şehir sokağında boynuzlu ahşap maskeli, post giymiş, belinde çanlar olan Krampus figürleri, akşamüstü ışık, arkada kalabalık. Gerçek etkinlik fotoğrafı gibi sunulmayacak.
+**Kaynak:** https://www.muenchen.de/veranstaltungen/freizeit/brauchtum/krampuslauf-ueber-den-muenchner-christkindlmarkt
+**Kayıt:** Dosya adı `K1 · Krampus.mp3` → Downloads
+
+## K2 · 3–5 Ara (yayın) · Aralık'ta Münih'te ücretsiz 5 şey (40 sn)
+
+**Seslendirme:** Aralık'ta Münih'te cebinden para çıkmadan yapabileceğin 5 şey. Bir: Tollwood Kış Festivali, Theresienwiese'de; dünya mutfakları, el işi stantları ve müzik. Giriş ücretsiz, 23 Aralık'a kadar. İki: Olympiapark'taki Märchenbazar; masalsı ışıklar ve sirk havası, giriş ücretsiz, 28 Aralık'a kadar. Üç: Marienplatz'taki büyük Noel pazarı, Noel arifesine kadar açık. Dört: 12 Aralık Cumartesi alışveriş gecesi; katılan mağazalar gece yarısına kadar açık. Beş: 13 Aralık'ta 300'ü aşkın maskeli Krampus'un eski şehirden geçtiği yürüyüş. Hangisine gidiyorsun? Yorumlara yaz, kaydet ve takip et.
+**Ekran:** 1 Tollwood · 23 Ara'ya kadar / 2 Märchenbazar · 28 Ara'ya kadar / 3 Marienplatz Noel pazarı · 24 Ara'ya kadar / 4 Alışveriş gecesi · 12 Ara / 5 Krampus yürüyüşü · 13 Ara 15:00
+**Görsel:** Arşivdeki Noel pazarı fotoğrafları (Marienplatz, Märchenbazar varsa); Tollwood ve Krampus için AI görsel + "Temsili görsel" etiketi
+**Kaynak:** muenchen.de (Tollwood 2026, Märchenbazar, Krampuslauf, Shopping-Nächte sayfaları)
+**Kayıt:** Dosya adı `K2 · Aralik 5 ucretsiz.mp3` → Downloads
+
+## H1 · 2–3 Ara (yayın, ACİL) · Büyücü temalı Noel pazarı — Praterinsel, sıra uyarısı (30 sn)
+
+**Seslendirme:** Münih'teki Harry Potter Noel pazarına gitmeyi düşünüyorsan önce bunu dinle. Pazar Praterinsel'de ve sadece 6 Aralık'a kadar açık. Giriş ücretsiz, bilet gerekmiyor. Ama biz bugün gittik ve sıra o kadar uzundu ki içeri giremedik. Ada dolunca girişi durduruyorlar. İpucu: Hafta içi saat 14'te, açılışta git. Hafta sonu 12'de açılıyor. Son giriş 21:30. İçeride fotoğraf köşeleri ve temalı yiyecek içecekler var. Sen gittin mi, sıra nasıldı? Yorumlara yaz, takip et.
+**Ekran:** Praterinsel · 6 Aralık'a kadar / Giriş ücretsiz, bilet yok / ⚠️ Çok sıra — ada dolunca giriş duruyor / Hafta içi 14:00 · hafta sonu 12:00 · son giriş 21:30
+**Görsel:** Tercihen eşinin çektiği gerçek sıra/giriş videosu veya fotoğrafı (en güçlü kanıt). AI görsel gerekirse: kar altında fenerli, gece bir Noel pazarı ve uzun bekleyen kuyruk — Harry Potter karakteri, logosu, Hogwarts, asa/gözlük/yara izi gibi marka unsurları YOK; köşede "Temsili görsel / AI".
+**Kaynak:** https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/harry-potter-weihnachtsmarkt
+**Kayıt:** Dosya adı `H1 · Praterinsel.mp3` → Downloads
