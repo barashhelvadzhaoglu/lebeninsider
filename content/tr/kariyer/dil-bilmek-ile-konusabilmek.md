@@ -36,7 +36,7 @@ Bu sadece dille ilgili bir durum değil. Kariyerinin başında olan kişiler, Ci
 
 Maalesef sınavı geçmek de yetmiyor. Senden o dili **konuşman** da bekleniyor.
 
-Kendi tecrübelerime dayanarak söylüyorum: Bir dille ilgili sınavı geçmek ayrı bir şey, o dili konuşmak tamamen ayrı bir şey. Sınava yönelik çalışıp sınavı geçip "ben B1 seviyesi sertifikaya sahibim" diyebilirsin. Ama biri sana "hadi toplantıyı İngilizce yapalım" dediğinde orada yeterince başarılı olamayabilirsin. Bunun gibi birçok durum var ve bu konular önemli.
+Kendi tecrübelerime dayanarak söylüyorum: Bir dille ilgili sınavı geçmek ayrı bir şey, o dili konuşmak tamamen ayrı bir şey. Sınava yönelik çalışıp sınavı geçip "ben B1 seviyesi sertifikaya sahibim" diyebilirsin. Ama biri sana "hadi toplantıyı İngilizce yapalım" dediğinde orada yeterince başarılı olamayabilirsin. Bunun gibi birçok durum var ve bu konular önemli. Almanya'da girdiğim DTZ sınavında da bunu yaşadım; yazma bölümünde tek puanla B1'i kaçırdım. O deneyimi ve ipuçlarını [Memorlex'in DTZ sayfasında](https://memorlex.com/tr/german/exams/dtz/) anlattım.
 
 ## Nasıl öğrenmeli?
 

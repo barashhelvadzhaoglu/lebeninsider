@@ -63,7 +63,7 @@ Industries also vary by region: Frankfurt is heavily focused on finance, Hamburg
 
 One year is plenty of time to start German from scratch and reach a solid foundation. It both boosts your Chancenkarte points and helps tremendously in everyday life and job interviews once you arrive here.
 
-We also built **[Memorlex](https://memorlex.com/)** for studying German vocabulary; you can make use of it. I also shared my advice on language learning in my post [knowing a language vs. being able to speak it](/en/career/knowing-a-language-vs-speaking-it/).
+We also built **[Memorlex](https://memorlex.com/)** for studying German vocabulary; you can make use of it. I also shared my advice on language learning in my post [knowing a language vs. being able to speak it](/en/career/knowing-a-language-vs-speaking-it/). Once you are here, the integration course ends with the DTZ exam; I shared my own exam experience and tips on [Memorlex's DTZ page](https://memorlex.com/en/german/exams/dtz/).
 
 ## In short
 

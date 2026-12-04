@@ -63,7 +63,7 @@ Sektörler de şehirlere göre değişiyor: Frankfurt'ta finans ağırlıklı, H
 
 Bir yıl, Almancaya sıfırdan başlayıp temel seviyeye gelmek için yeterli bir süre. Hem Chancenkarte puanına katkısı var, hem de buraya geldiğinde gündelik hayatta ve iş görüşmelerinde çok işine yarıyor.
 
-Almanca kelime çalışmak için biz de **[Memorlex](https://memorlex.com/)**'i kurduk; oradan yararlanabilirsin. Dil konusundaki tavsiyelerimi de [dil bilmek ile konuşabilmek](/tr/kariyer/dil-bilmek-ile-konusabilmek/) yazısında anlattım.
+Almanca kelime çalışmak için biz de **[Memorlex](https://memorlex.com/)**'i kurduk; oradan yararlanabilirsin. Dil konusundaki tavsiyelerimi de [dil bilmek ile konuşabilmek](/tr/kariyer/dil-bilmek-ile-konusabilmek/) yazısında anlattım. Buraya geldikten sonra entegrasyon kursunun sonunda girdiğim DTZ sınavındaki deneyimimi ve ipuçlarımı da [Memorlex'in DTZ sayfasında](https://memorlex.com/tr/german/exams/dtz/) paylaştım.
 
 ## Kısacası
 

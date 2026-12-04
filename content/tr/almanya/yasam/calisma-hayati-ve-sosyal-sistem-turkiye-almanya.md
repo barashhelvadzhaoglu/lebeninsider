@@ -33,7 +33,7 @@ Ben başvuru formunda mini job yapmak istediğimi seçtim.
 
 Lieferando'ya 2025 yazında, temmuz sonu gibi başvurdum; o zaman kabul etmediler. Birkaç ay sonra "şehirde kuryeye ihtiyaç var" gibi bir mail geldi, tekrar başvurdum ve bu sefer kabul ettiler. Ocak 2026'da çalışmaya başladım.
 
-İşe başlamadan önce yaklaşık 1,5 saatlik bir online eğitim verdiler: Almanya'daki bisiklet kuralları, yolun hep sağından gitmek, kırmızı ışıkta geçmemek, kask takmak gibi. Sonra direkt işe başladık. Çok fazla Almanca da sormadılar; o zaman benim Almancam A1–A2 seviyesindeydi, entegrasyon kursuna devam ediyordum.
+İşe başlamadan önce yaklaşık 1,5 saatlik bir online eğitim verdiler: Almanya'daki bisiklet kuralları, yolun hep sağından gitmek, kırmızı ışıkta geçmemek, kask takmak gibi. Sonra direkt işe başladık. Çok fazla Almanca da sormadılar; o zaman benim Almancam A1–A2 seviyesindeydi, entegrasyon kursuna devam ediyordum. (Kursun sonundaki DTZ sınavı deneyimimi [şurada](https://memorlex.com/tr/german/exams/dtz/) anlattım.)
 
 Başta normal bisikletim vardı; birkaç ay elektriksiz bisikletle çalıştım, sonra kendime elektrikli bisiklet aldım. Onu nasıl aldığımı [ikinci el bisiklet yazısında](/tr/almanya/yasam/ikinci-el-bisiklet-almanya-deutschlandticket/) anlattım.
 
