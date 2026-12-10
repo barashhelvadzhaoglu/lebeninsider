@@ -560,3 +560,27 @@ Marienplatz'taki büyük pazar açılmadan da Münih'te Noel havası başladı. 
 **Görsel:** Tercihen eşinin çektiği gerçek sıra/giriş videosu veya fotoğrafı (en güçlü kanıt). AI görsel gerekirse: kar altında fenerli, gece bir Noel pazarı ve uzun bekleyen kuyruk — Harry Potter karakteri, logosu, Hogwarts, asa/gözlük/yara izi gibi marka unsurları YOK; köşede "Temsili görsel / AI".
 **Kaynak:** https://www.muenchen.de/veranstaltungen/freizeit/weihnachtsmarkt-christkindlmarkt/harry-potter-weihnachtsmarkt
 **Kayıt:** Dosya adı `H1 · Praterinsel.mp3` → Downloads
+
+---
+# 9 Aralık 2026 — yeni çekimler (Marienplatz 2.12, Tollwood 7.12, Rothenburg 21.11)
+
+## A06 · Tollwood — SES HAZIR (mevcut kayıt), gerçek 7.12 fotoğraflarıyla yeniden kurgulandı
+Not: Kayıtta "24 Kasım'da açılıyor" geçiyor; artık açık. İstersen yeniden oku (aşağıdaki güncel metin), istemezsen mevcut kayıtla yayınlanır.
+**Güncel seslendirme (isteğe bağlı):** Oktoberfest'in yapıldığı alan kışın bambaşka: Tollwood kış festivali. 23 Aralık'a kadar açık ve giriş ücretsiz. Dev iskambil kulesi, ışıklı çadırlar, el yapımı ürünler ve dünya mutfaklarından yemekler. Biz akşam gittik; pizza yedik, çocuklar ışıkların arasında koşturdu. Hafta içi 14'te, hafta sonu 11'de açılıyor. U4 ve U5 ile Theresienwiese'de in. Klasik Noel pazarından farklı bir şey arıyorsan tam sana göre.
+**Kayıt (yeniden okursan):** `A06b · Tollwood.mp3` → Downloads
+
+## M2 · Marienplatz Noel pazarı — akşam, kendi çekimimiz (35 sn)
+**Başlık:** Münih'in kalbinde Noel pazarı: Marienplatz'ta bir akşam 🎄 #shorts
+**Seslendirme:** Münih'in en büyük Noel pazarı Marienplatz'ta bir akşam. Belediye binasının önünde dev Noel ağacı, etrafında yüzlerce ahşap stant. Önce sıcak bir Glühwein; kupayı geri verirsen depozitonu geri alırsın, istersen hatıra olarak saklarsın. Sonra bol peynirli Käsespätzle ve patatesli Schupfnudeln. Akşam saatlerinde çok kalabalık oluyor, çocukla gidiyorsan erken saatleri seç. Pazar 24 Aralık'a kadar açık. Sen hangisini denerdin, yorumlara yaz.
+**Ekran:** Marienplatz Christkindlmarkt / 24 Aralık'a kadar / Glühwein · Käsespätzle · Schupfnudeln / Akşam kalabalık → erken git
+**Kayıt:** `M2 · Marienplatz.mp3` → Downloads
+
+## A13 · Rothenburg Reiterlesmarkt — metin mevcut (yukarıda A13), sadece ses gerekiyor
+**Kayıt:** `A13 · Rothenburg.mp3` → Downloads
+
+## R2 · Rothenburg: yılın 365 günü Noel (35 sn)
+**Başlık:** Yılın her günü Noel olan dükkân 🎄 Rothenburg Käthe Wohlfahrt #shorts
+**Seslendirme:** Temmuzda bile Noel olan bir yer var: Rothenburg ob der Tauber'deki Käthe Wohlfahrt Noel köyü. Bir dükkân ama içi koca bir köy gibi; ahşap evler, dev fındıkkıranlar, binlerce el yapımı süs. Ortada iki bine yakın süsle donatılmış beyaz bir Noel ağacı var. Giriş ücretsiz, yıl boyu açık. Üst katında da Alman Noel Müzesi var; Noel ağacı geleneğinin nasıl başladığını anlatıyor. Biz kasım sonunda gittik, kalabalıktı ama değdi. Rothenburg'a yolun düşerse mutlaka uğra.
+**Ekran:** Käthe Wohlfahrt Weihnachtsdorf / Yıl boyu açık · Giriş ücretsiz / Üst kat: Deutsches Weihnachtsmuseum
+**Kaynak:** https://www.kaethe-wohlfahrt.com/en/rothenburg-odt · https://bavaria.travel/stories/german-christmas-museum/
+**Kayıt:** `R2 · Rothenburg Kaethe.mp3` → Downloads
