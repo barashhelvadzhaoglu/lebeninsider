@@ -584,3 +584,22 @@ Not: Kayıtta "24 Kasım'da açılıyor" geçiyor; artık açık. İstersen yeni
 **Ekran:** Käthe Wohlfahrt Weihnachtsdorf / Yıl boyu açık · Giriş ücretsiz / Üst kat: Deutsches Weihnachtsmuseum
 **Kaynak:** https://www.kaethe-wohlfahrt.com/en/rothenburg-odt · https://bavaria.travel/stories/german-christmas-museum/
 **Kayıt:** `R2 · Rothenburg Kaethe.mp3` → Downloads
+
+---
+# "2027'de neler değişiyor" short'ları (U4'ten) — yayın 28 Ara – 3 Oca
+
+## Y1 · Asgari ücret ve minijob (25 sn)
+**Seslendirme:** 1 Ocak'tan itibaren Almanya'da asgari ücret saatte 14 euro 60 sent. Tam zamanlı çalışana ayda brüt yaklaşık 2.530 euro. Minijob sınırı da 603'ten 633 euroya çıkıyor. Minijobdaysan saatlerini kontrol et, sınırı aşma. 2027'de değişen her şey uzun videoda.
+**Kayıt:** `Y1 · asgari ucret.mp3`
+
+## Y2 · Kindergeld 267 € (25 sn)
+**Seslendirme:** Almanya'da çocuk parası artıyor: Ocak'tan itibaren çocuk başına ayda 267 euro, 2028'de 272 euro planlanıyor. Zaten Kindergeld alıyorsan yeni başvuru gerekmiyor, artış otomatik. Yeni doğan bebekler için de başvurusuz ödeme geliyor. Detaylar uzun videoda.
+**Kayıt:** `Y2 · Kindergeld.mp3`
+
+## Y3 · Deutschlandticket 66,80 € (20 sn)
+**Seslendirme:** Deutschlandticket yine zamlandı: Ocak'tan itibaren ayda 66 euro 80 sent. Bu kez fiyatı maliyet formülü belirledi, yani her yıl böyle güncellenecek. Abonelik otomatik devam ediyor; istemiyorsan aylık iptal edebilirsin.
+**Kayıt:** `Y3 · Deutschlandticket.mp3`
+
+## Y4 · Sağlıkta artan katkı payları (25 sn)
+**Seslendirme:** 2027'de doktora ve eczaneye biraz daha fazla ödeyeceğiz. Reçeteli ilaçta katkı payı en az 7 buçuk, en fazla 15 euro. Hastanede günlük pay 15 euro. Diş protezinde sigortanın katkısı düşüyor; tedavi planlıyorsan onayı yılbaşından önce al.
+**Kayıt:** `Y4 · saglik.mp3`

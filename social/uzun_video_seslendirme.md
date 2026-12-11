@@ -86,3 +86,51 @@ Eski şehrin sokakları Arnavut kaldırımı; bebek arabasıyla biraz sarsıntı
 
 **Kapanış**
 Regensburg, Münih'ten yapılabilecek en kolay ve en tarihi günübirlik gezilerden biri. Tek bir Deutschlandticket, rahat bir ayakkabı ve biraz merak yeterli. Detaylı rehber açıklamada. Almanya'da yaşamın küçük detayları için takip et.
+
+---
+
+# U4 · "Almanya'da bu ay" #1 — 2027'de Almanya'da neler değişiyor? (~8 dk)
+
+**Yayın hedefi:** 27–30 Aralık 2026 · **Seslendirme:** 20–25 Aralık arası → Downloads: `U4 · 2027 degisiklikler.mp3`
+**Başlık:** 2027'de Almanya'da neler değişiyor? Asgari ücret, Kindergeld, Deutschlandticket ve daha fazlası
+**Not:** [köşeli parantez] içindekiler yayından önce tekrar kontrol edilecek (meclisten henüz son onay almamış kalemler). Yayın günü durumu güncellerim.
+
+**[GİRİŞ]**
+1 Ocak 2027'den itibaren Almanya'da cebimizi doğrudan etkileyen bir sürü şey değişiyor. Maaşlar, çocuk parası, vergi, Deutschlandticket, sağlık masrafları… Bu videoda hepsini tek tek, sade bir dille anlatıyorum. Videonun sonunda da "senin yapman gerekenler" diye kısa bir kontrol listesi var. Leben Insider'a hoş geldin; burada Almanya'da yaşamı yaşayan biri olarak anlatıyoruz. Başlayalım.
+
+**[1 · İŞ VE MAAŞ]**
+İlk ve en net değişiklik asgari ücret. 1 Ocak'tan itibaren saatlik asgari ücret 13 euro 90 sentten 14 euro 60 sente çıkıyor. Tam zamanlı çalışan biri için bu ayda brüt yaklaşık 2.530 euro demek.
+Asgari ücret yükselince minijob sınırı da yükseliyor: ayda 603 eurodan 633 euroya. Yani minijobda çalışıyorsan artık ayda 633 euroya kadar kesintisiz kazanabilirsin. Saatin arttıysa işvereninle çalışma saatini kontrol et; yoksa sınırı aşabilirsin.
+
+**[2 · AİLELER: KINDERGELD]**
+Çocuklu ailelere iyi haber: Kindergeld, yani çocuk parası, çocuk başına ayda 259 eurodan 267 euroya çıkıyor. Yılda çocuk başına 96 euro fazla. 2028'de bir adım daha artıp 272 euro olması planlanıyor. Zaten Kindergeld alıyorsan yeni başvuru yapmana gerek yok; artış otomatik yansıyor. [Federal Konsey onayı — yayından önce kontrol]
+Bir de güzel bir kolaylık geliyor: Yeni doğan bebekler için Kindergeld'in, başvuru beklemeden otomatik ödenmesi planlanıyor; önce kardeşi olan bebekler için, yıl sonuna kadar da ilk çocuklar için.
+
+**[3 · VERGİ]**
+Vergide de küçük bir rahatlama var [reform meclis sürecinde — kontrol]. Vergiden muaf temel tutar, yani Grundfreibetrag, 12.348 eurodan 12.564 euroya çıkıyor. İş giderleri için otomatik düşülen götürü tutar da 1.230 eurodan 1.430 euroya yükseliyor. Kısacası çoğu çalışan, maaş bordrosunda biraz daha az vergi görecek.
+Bir de vergi kararınla ilgili pratik bir değişiklik: 2027'den itibaren vergi kararı, yani Steuerbescheid, normalde dijital olarak gelecek. ELSTER hesabını ve e-posta adresini güncel tut.
+
+**[4 · ULAŞIM: DEUTSCHLANDTICKET]**
+Deutschlandticket yine zamlanıyor: ayda 63 eurodan 66 euro 80 sente. Bu yıl ilk kez fiyat siyasi pazarlıkla değil, personel ve enerji maliyetlerine bağlı bir formülle hesaplandı; yani bundan sonra her yıl bu formüle göre değişecek. İşveren üzerinden Jobticket kullanıyorsan fiyat 63 euro 46 sent.
+
+**[5 · SAĞLIK]**
+Sağlıkta ise cebimizden çıkan payların bir kısmı artıyor. Reçeteli ilaçta katkı payı en az 5 eurodan 7 buçuk euroya, en fazla 10 eurodan 15 euroya çıkıyor. Hastanede yatışta günlük pay 10 eurodan 15 euroya yükseliyor. Diş protezinde sigortanın katkısı biraz düşüyor; diş tedavisi planlıyorsan, onayı yılbaşından önce almak avantajlı olabilir. Homeopati ise artık yasal sigorta tarafından karşılanmayacak.
+Çocuğu hastalanan ebeveynler için Kinderkrankengeld günleri, çocuk başına 15 günden tekrar 10 güne iniyor; tek ebeveynler için 20 gün.
+
+**[6 · DİĞER KÜÇÜK AMA ÖNEMLİ DEĞİŞİKLİKLER]**
+Mektup pulu pahalanıyor: standart mektup 95 sentten 1 euro 15 sente çıkıyor.
+Elektrik vergisinin bir yıllığına AB'nin en düşük seviyesine indirilmesi planlanıyor; bu da ortalama bir hane için yılda yaklaşık 46 euro tasarruf demek [meclis onayı — kontrol].
+Emeklilik tarafında, yeni Riester sözleşmesi artık yapılamıyor; yerine devlet destekli yeni bir yatırım hesabı, Altersvorsorgedepot geliyor. Eski Riester sözleşmen varsa korunuyor.
+Yıl içinde gelecekler de var: Şubat'tan itibaren yeni telefon ve laptoplarda bataryanın değiştirilebilir olması zorunlu oluyor. Temmuz'dan itibaren AB genelinde şirketlere nakit ödemeye 10.000 euro sınırı geliyor; yani araba gibi büyük alımlarda nakit dönemi bitiyor. Ekim'den itibaren de uçuşlarda yeni yolcu hakları geliyor; örneğin küçük bir kabin çantası ücretsiz olacak.
+
+**[7 · SENİN YAPMAN GEREKENLER — KONTROL LİSTESİ]**
+Bir: Minijobdaysan saatlerini yeni 633 euro sınırına göre kontrol et.
+İki: Deutschlandticket aboneliğin otomatik yeni fiyata geçiyor; istemiyorsan aylık iptal edebilirsin.
+Üç: Sağlık sigortanın ek primini, yani Zusatzbeitrag'ı kontrol et; zam geldiyse sigorta şirketini değiştirme hakkın var.
+Dört: Diş protezi gibi büyük bir tedavi planlıyorsan onayı yılbaşından önce almayı düşün.
+Beş: ELSTER'de e-posta ve adres bilgilerin güncel olsun.
+
+**[KAPANIŞ]**
+İşte 2027'de Almanya'da değişenlerin özeti. Her ayın başında "Almanya'da bu ay" diye böyle kısa bir özet yapacağız: yasalarda, paramızda ve günlük hayatta neler değişti, hepsi tek videoda. Kaçırmamak için abone ol; sorularını da yorumlara yaz, bir sonraki videoda cevaplayalım. Kaynakların hepsi açıklamada. Görüşmek üzere.
+
+**Kaynaklar (açıklamaya):** bundesregierung.de (Mindestlohn, Einkommensteuerreform 2027) · verbraucherzentrale.nrw/aenderungen2027 · stmb.bayern.de (Deutschlandticket 66,80 €) · handwerksblatt.de (Porto, Übersicht)
