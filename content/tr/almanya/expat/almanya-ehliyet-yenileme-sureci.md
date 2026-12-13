@@ -1,6 +1,7 @@
 ---
 title: "Türk Ehliyetiyle Almanya'da Araç Kullanmak: 6 Ay Kuralı ve Alman Ehliyetine Geçiş"
 date: 2026-03-10
+lastmod: 2026-12-14
 draft: false
 description: "Türk ehliyeti Almanya'da Anmeldung'dan itibaren 6 ay geçerli. Sonrası için göz testi, ilk yardım, teori ve direksiyon sınavı. Başka bir AB ülkesinde çevrilmiş ehliyetler için Ağustos 2026 değişikliği."
 tags:
@@ -17,6 +18,8 @@ translationKey: "post-license-exchange"
 ---
 
 Türkiye'den Almanya'ya taşınanların ilk sorularından biri: "Türk ehliyetimle burada ne kadar araba kullanabilirim?" Kısa cevap: **Adres kaydından itibaren 6 ay.** Sonrasında Alman ehliyetine geçmen gerekiyor ve Türk ehliyeti için bu, sınavlar demek. Bu yazıda kuralı ve süreci özetliyorum.
+
+{{< youtube TMtQxT53EmU >}}
 
 *Not: Kendi deneyimime ve resmi kurallara dayanıyor; hukuki danışmanlık değil. Güncel bilgi için bağlı olduğun ehliyet dairesine (Führerscheinstelle) sor.*
 
@@ -63,6 +66,16 @@ Ehliyet dairesine göre küçük farklar olabilir, ama genelde şunlar isteniyor
 - **Sürücü kursu:** en büyük kalem. Kayıt ücreti, aldığın ders sayısı ve kursun sınav için aldığı hizmet bedeli kursa göre çok değişiyor. Birkaç kurstan fiyat al.
 
 Sınav kurumu ücretleri resmi olarak belirleniyor; kurs ücretleri ise serbest.
+
+## Bundestag'da dilekçe: Türk ehliyeti sınavsız çevrilebilecek mi?
+
+Ağustos 2026'da Bundestag'a bir dilekçe sunuldu (**Petition 207725**). Dilekçe, Türkiye'de alınmış A ve B sınıfı ehliyetlerin Almanya'da sınavsız çevrilebilmesini istiyor.
+
+- İmzalar **30 Aralık 2026**'ya kadar toplanıyor.
+- **30.000 imzaya** ulaşan dilekçeler genelde Bundestag'ın dilekçe komisyonunda açık oturumda görüşülüyor.
+- Bu, kuralın hemen değişeceği anlamına gelmiyor. Değişiklik için Türkiye'nin Anlage 11 listesine alınması gerekiyor; bu da iki ülke arasında anlaşma ve yönetmelik değişikliği demek. Ağustos 2026'da Ukrayna ve Karadağ bu listeye eklendi; yani liste değişebiliyor.
+
+Dilekçeyi Bundestag'ın e-Petitionen sitesinde **207725** numarasıyla aratarak bulabilir ve imzalayabilirsin.
 
 ## Sık sorulan sorular
 
